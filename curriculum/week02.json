@@ -202,7 +202,7 @@
         },
         {
           "keys": "{count}.",
-          "desc": "repeat the last change count times."
+          "desc": "redo the last change with a new count: after 2dd, 3. deletes 3 lines (the count replaces the 2)."
         },
         {
           "keys": "A;<Esc> then j.",
@@ -288,7 +288,7 @@
         {
           "id": "2.5-q4",
           "q": "Delete 2 lines, then repeat it 3 times?",
-          "a": "2dd then 3. (each . deletes 2 more lines)"
+          "a": "2dd... (each . deletes 2 more lines; 3. would delete only 3, because a count replaces the 2)"
         },
         {
           "id": "2.5-q5",
